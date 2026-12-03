@@ -6,7 +6,7 @@ I'm a software engineer at [Agoric](https://agoric.com/), and an open Web advoca
 
 ## Skills
 
-React 👍 to endorse or 👎 to dispute.
+To endorse, react 👍 Apprentice, 🎉 Journeyer, or 🚀 Master ([levels](https://github.com/dckc/vattr97/issues/3#issuecomment-7392717959)).
 
 - [Clinical Informatics](https://github.com/dckc/dckc/issues/1)
 - [Knowledge Engineering](https://github.com/dckc/dckc/issues/2)
